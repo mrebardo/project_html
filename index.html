@@ -25,6 +25,8 @@
                 class="header__logo-image"
                 src="images/logo.svg"
                 alt="F&B"
+                width="65"
+                height="20"
             >
         </a>
         <nav class="header__nav">
@@ -35,17 +37,17 @@
                 <li class="header__item">
                     <a class="header__link" href="#">Новые артефакты</a>
                 </li>
-                <li class="header__item support__title">
+                <li class="header__item">
                     <a class="header__link" href="#">Помочь проекту</a>
                 </li>
             </ul>
         </nav>
         <div class="header__actions">
             <button class="header__button" type="button">
-                <img src="images/log-in.svg" alt="логин">
+                <img src="images/search.svg" alt="серч">
             </button>
             <button class="header__button" type="button">
-                <img src="images/search.svg" alt="серч">
+                <img src="images/log-in.svg" alt="логин">
             </button>
         </div>
     </div>
@@ -65,7 +67,16 @@
                 </p>
                 
                 <a class="hero__link" href="#">
-                    Исследовать →
+                    <span>Исследовать </span>
+                    <svg 
+                        width="44" 
+                        height="15" 
+                        viewBox="0 0 44 15" 
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+                    <path 
+                        d="M0 7.36395L0 8.36395L43 8.36395V7.36395V6.36395L0 6.36395L0 7.36395ZM43.7071 8.07106C44.0976 7.68054 44.0976 7.04737 43.7071 6.65685L37.3431 0.292885C36.9526 -0.0976396 36.3195 -0.0976396 35.9289 0.292885C35.5384 0.683409 35.5384 1.31657 35.9289 1.7071L41.5858 7.36395L35.9289 13.0208C35.5384 13.4113 35.5384 14.0445 35.9289 14.435C36.3195 14.8255 36.9526 14.8255 37.3431 14.435L43.7071 8.07106Z" fill="#BAE249"/>
+                    </svg>
                 </a>
             </div>
         </section>
@@ -169,6 +180,39 @@
             </div>
         </section>
 
+        <div class="catalog__pagination">
+            <button class="catalog__pagination-button" type="button">
+                <svg
+                    width="26"
+                    height="16"
+                    viewBox="0 0 26 16"
+                >
+                <path
+                    d="M.3 7.3A1 1 0 0 0 .3 8.7L6.7 15.1A1 1 0 1 0 8.1 13.7L2.4 8 8.1 2.3A1 1 0 0 0 6.7.9L.3 7.3ZM26 7H1V9H26V7Z"
+                    fill="currentColor"
+                />
+                </svg>
+            </button>
+
+            <span class="catalog__page">
+                1 из 3
+            </span>
+
+            <button class="catalog__pagination-button" type="button">
+                <svg
+                    width="26"
+                    height="16"
+                    viewBox="0 0 26 16"
+                >
+                <path
+                    d="M25.7 8.7A1 1 0 0 0 25.7 7.3L19.3.9A1 1 0 0 0 17.9 2.3L23.6 8 17.9 13.7A1 1 0 1 0 19.3 15.1L25.7 8.7ZM0 9H25V7H0V9Z"
+                    fill="currentColor"
+                />
+                </svg>
+            </button>
+        </div>
+
+
         <section class="new_artifacts">
             <div class="container artifacts__container">
                 <h2 class="new-artifacts__title">
@@ -192,26 +236,130 @@
 Есть над чем задуматься: представители современных социальных резервов своевременно верифицированы.
                         </p>
 
-                        <a href="#" class="new-artifacts__link">
-                            Читать далее
+                        <a class="new-artifacts__link" href="#support">
+                            <span>Читать далее</span>
+
+                            <svg 
+                                width="44" 
+                                height="15" 
+                                viewBox="0 0 44 15" 
+                                fill="none" 
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                            <path 
+                                d="M0 7.36401L0 8.36401L43 8.36401V7.36401V6.36401L0 6.36401L0 7.36401ZM43.7071 8.07112C44.0976 7.6806 44.0976 7.04743 43.7071 6.65691L37.3431 0.292946C36.9526 -0.0975785 36.3195 -0.0975785 35.9289 0.292946C35.5384 0.68347 35.5384 1.31664 35.9289 1.70716L41.5858 7.36401L35.9289 13.0209C35.5384 13.4114 35.5384 14.0446 35.9289 14.4351C36.3195 14.8256 36.9526 14.8256 37.3431 14.4351L43.7071 8.07112Z" 
+                                fill="#0B1919"
+                            />
+                            </svg>
                         </a>
                     </div>
                 </div>
             </div>
         </section>
 
+        <section class="support" id="support">
+            <div class="container support__container">
+                <h2 class="support__title">Помочь проекту</h2>
+
+                <p class="support__description">
+                    Ваша поддержка помогает пополнять коллекцию, исследовать новые образцы
+                    и сохранять природные артефакты для будущих поколений.
+                </p>
+
+                <form class="support__form" action="#" method="post">
+                    <div class="support__field">
+                        <label class="visually-hidden" for="support-name">Имя</label>
+                        <input
+                            class="support__input"
+                            id="support-name"
+                            type="text"
+                            name="name"
+                            placeholder="Имя"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+                    <div class="support__field">
+                        <label class="visually-hidden" for="support-email">Email</label>
+                        <input
+                            class="support__input"
+                            id="support-email"
+                            type="email"
+                            name="email"
+                            placeholder="Email"
+                            required
+                        >
+                    </div>
+                    
+                    <button class="support__button" type="submit">
+                        Отправить
+                    </button>
+
+                </form>
+            </div>
+        </section>
     </main>
 
     <footer class="footer">
         <div class="footer__socials">
-            <a class="footer__link" href="#">YouTube</a>
-            <a class="footer__link" href="#">Instagram</a>
-            <a class="footer__link" href="#">Facebook</a>
-            <a class="footer__link" href="#">Twitter</a>
+            <a class="footer__social-link" href="#">
+                <svg
+                    width="20"
+                    height="16"
+                    viewBox="0 0 20 16"
+                >
+                <path
+                d="M19.5 2.5C20 4.3 20 8 20 8S20 11.7 19.5 13.5C19.3 14.5 18.5 15.3 17.6 15.5 15.9 16 10 16 10 16S4.1 16 2.4 15.5C1.5 15.3.7 14.5.5 13.5 0 11.7 0 8 0 8S0 4.3.5 2.5C.7 1.5 1.5.7 2.4.5 4.1 0 10 0 10 0S15.9 0 17.6.5C18.5.7 19.3 1.5 19.5 2.5ZM8 11.5 14 8 8 4.5V11.5Z"
+                fill="currentColor"
+                />
+                </svg>
+            </a>
+
+            <a class="footer__social-link" href="#">
+                <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20"
+                >
+                <path
+                d="M10 0C4.5 0 0 4.5 0 10S4.5 20 10 20 20 15.5 20 10 15.5 0 10 0Zm0 15a5 5 0 1 1 0-10 5 5 0 0 1 0 10Zm5.3-9a1.3 1.3 0 1 1 0-2.5 1.3 1.3 0 0 1 0 2.5ZM10 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"
+                fill="currentColor"
+                />
+                </svg>
+            </a>
+
+            <a class="footer__social-link" href="#">
+                <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 18 18"
+                >
+                <path
+                d="M12.4 18V11H14.7l.4-2.7h-2.7V6.6c0-.8.2-1.3 1.3-1.3h1.5V2.9c-.7-.1-1.4-.1-2.1-.1-2.1 0-3.5 1.3-3.5 3.6v2H7.3V11h2.3v7H1a1 1 0 0 1-1-1V1a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1h-4.6Z"
+                fill="currentColor"
+                />
+                </svg>
+            </a>
+
+            <a class="footer__social-link" href="#">
+                <svg
+                    width="22"
+                    height="18"
+                    viewBox="0 0 22 18"
+                >
+                <path
+                d="M21.2 2.7c-.8.3-1.6.5-2.4.6.9-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.7 1a4.2 4.2 0 0 0-7.1 3.8A12 12 0 0 1 2.2 1.5a4.2 4.2 0 0 0 1.3 5.5c-.7 0-1.3-.2-1.9-.5v.1c0 2 1.4 3.7 3.4 4.1-.6.2-1.3.2-1.9.1a4.2 4.2 0 0 0 3.9 2.9 8.5 8.5 0 0 1-6.2 1.7 12 12 0 0 0 6.4 1.9c7.7 0 11.9-6.4 11.9-11.9v-.5c.8-.6 1.5-1.3 2.1-2.2Z"
+                fill="currentColor"
+                />
+                </svg>
+            </a>
         </div>
+
         <p class="footer__copyright">
-            F&B © 2026
+            <small>F&amp;B © 2026</small>
         </p>
     </footer>
+
 </body>
 </html>
