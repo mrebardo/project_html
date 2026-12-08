@@ -4,50 +4,48 @@
 
 body {
     margin: 0;
-    padding: 40px;
     font-family: Arial, sans-serif;
-}
-
-.photo {
-    width: 500px;
-    height: 300px;  
-    position: relative;
-}
-
-.photo__image {
-    display: block;
-    max-width: 100%;
-    max-height: 100%;
-}
-
-.photo__badge {
-    position: absolute;
-    top: 20px;
-    left: 20px;
-    margin: 0;
-    padding: 0 25px;
-    background-color: rgba(4, 172, 172, 0.5);
-    color: midnightblue;
-    z-index: 1;
-}
-
-.photo__number {
-    position: absolute;
-    top: 35px;
-    left: 70px;
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    background-color: rgba(51, 51, 51, 1);
-    margin: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: lightcyan;
-    z-index: 2;
 }
 
 .header {
     position: sticky;
     background-color: black;
+    padding: 10px 20px;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+}
+
+.header__list {
+    display: flex;
+    gap: 64px;
+}
+
+.header__container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.input__block {
+    display: flex;
+    flex-direction: column;
+    max-width: 420px;
+    gap: 20px;
+    padding: 24px;
+    background-color: bisque;
+    border: 1px solid darkslategrey;
+}
+
+#message {
+    min-height: 120px;
+    max-width: 370px;
+    min-width: 370px;
+}
+
+.sub {
+    width: 100px;
+    padding: 10px;
+    background-color: #bae249;
+    font-weight: 900;
 }

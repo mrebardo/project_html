@@ -382,3 +382,151 @@ button {
     color: #0b1919;
     background-color: #bae249;
 }
+
+.header__link,
+.header__button svg,
+.hero__link,
+.card__link,
+.catalog__pagination-button,
+.new-artifacts__link,
+.support__button, 
+.footer__social-link {
+    transition: 
+        color 0.3s ease,
+        background-color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.header__link:hover {
+    color: #bae249;
+}
+
+.header__link:active {
+    color: #688b05;
+}
+
+.header__button svg {
+    color: #bae249;
+}
+
+.header__button svg:hover {
+    color: #91ac46;
+}
+
+.header__button svg:active {
+    color: #688b05;
+}
+
+.hero__link:hover {
+    color: #91ac46;
+}
+
+.hero__link:active {
+    color: #688b05;
+}
+
+.header__link:focus,
+.header__button:focus,
+.hero__link:focus {
+    outline: 1px solid #83a440;
+}
+
+.card__link:hover {
+    color: #0b1919;
+}
+
+.card__link:focus {
+    outline: 1px solid #83a440;
+    outline-offset: 3px;
+}
+
+.card__link:active {
+    border-color: #688b05;
+    background-color: #688b05;
+}
+
+.catalog__pagination-button:hover {
+    color: #bae249;
+}
+
+.catalog__pagination-button:active {
+    color: #688b05;
+}
+
+.catalog__pagination-button:focus {
+    outline: 2px solid #83a440;
+    outline-offset: 2px;
+}
+
+.new-artifacts__link:hover {
+    color: #688b05;
+}
+
+.new-artifacts__link:active {
+    color: #899d9d;
+}
+
+.new-artifacts__link:focus {
+    outline: 1px solid #83a440;
+}
+
+.support__input {
+    min-height: 45px;
+    padding: 10px 16px;
+    border: 1px solid transparent;
+    color: #0b1919;
+    background-color: #ffffff;
+    transition: background-color 0.3s ease;
+}
+
+.support__input:hover {
+    background-color: #899d9d;
+}
+
+.support__input:focus {
+    outline: 1px solid #83a440;
+    outline-offset: 3px;
+}
+
+.support__input:active {
+    background-color: #899d9d;
+}
+
+.support__input::placeholder {
+    color: #899d9d;
+    transition: color 0.3s ease;
+}
+
+.support__input:hover::placeholder {
+    color: #ffffff;
+}
+
+.support__input:active::placeholder {
+    color: #0b1919;
+}
+
+.support__button:hover {
+    background-color: #91ac46;
+}
+
+.support__button:focus {
+    outline: 1px solid #83a440;
+    outline-offset: 3px;
+}
+
+.support__button:active {
+    background-color: #688b05;
+}
+
+.footer__link:hover {
+    color: #bae249;
+}
+
+.footer__link:active {
+    color: #688b05;
+}
+
+.footer__link:focus {
+    outline: 1px solid #83a440;
+    outline-offset: 3px;
+}

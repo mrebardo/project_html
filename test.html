@@ -7,119 +7,72 @@
     <link rel="stylesheet" href="styles/test.css">
 </head>
 <body>
-    <div class="input__block">
-        <h1 class="hi">Приветики пистолетики</h1>
+    <h2>Обратная связь</h2>
 
-        <p class="hi2">Это вводный блок</p>
-    </div>
+    <form method="post" class="input__block">
+        <label for="topic">Тема обращения:</label>
+        <select id="topic" name="topic" required>
+            <option value="" disabled selected>Выберите тему</option>
+            <option value="collection">Пополнение коллекции</option>
+            <option value="collaboration">Сотрудничество</option>
+            <option value="other">Другой вопрос</option>
+        </select>
+
+        <label for="message">Сообщение:</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button class="sub" type="submit">Отправить</button>
+    </form>
+
     <header class="header">
-        <div class="container header__container">                     
-            <a href="#top" class="header__logo" aria-label="twitter - на главную">
+        <div class="container header__container" aria-label="wtf - он топ">  
+            <a href="#" class="header__logo">
                 <img
                     class="header__logo-image"
-                    src="images/Vector (2).svg"
-                    alt="twitter"
+                    src="images/svg-6.svg"
+                    alt="wtf"
+                    width="100"
+                    height="100%"
                 >
-            </a>
+            </a>                   
             <nav class="header__nav">
                 <ul class="header__list">
                     <li class="header__item">
-                        <a class="header__link" href="#">Меню</a>
+                        <a class="header__link" href="#">Каталогуе</a>
                     </li>
                     <li class="header__item">
-                        <a class="header__link" href="#">Мне повезет</a>
+                        <a class="header__link" href="#">Нью артефактс</a>
                     </li>
-                    <li class="header__item support__title">
-                        <a class="header__link" href="#">Задонатить</a>
+                    <li class="header__item">
+                        <a class="header__link" href="#">Хелп проджект</a>
                     </li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <div class="photo">
-        <img class="photo__image" src="images/Polypody.png" alt="photo">
+    <div class="block_one">
+        <h1>Зе фёрст блок</h1>
 
-        <p class="photo__badge">Новинка</p>
-
-        <p class="photo__number">01</p>
+        <p>Зис ис э кул дескрипшн оф фёрст блок</p>
     </div>
-    
-    <div class="wtf">
-        <h1>lflfl
-        odjofjoiefoefioef
-        fowefoifoewoepoef
-        fiowfkfeoif
-        </h1>
 
-        <h2>
-            edopiwjoipuaiuoef
-            ergeroijgigoug
-            qwdqjqoiwe
-        </h2>
+    <div class="block_second">
+        <h1>Зе секонд блок</h1>
 
-        <h3>
-            edfoufiourhofui
-            ergkeroigogij
-            qwoehquieygqeyguejkff
-        </h3>
+        <p>Зис ис э найс дескрипшн оф секонд блок</p>
+    </div>
 
-        <h4>
-            fd
-        </h4>
+    <div class="block_third">
+        <h1>Зе сёрд блок</h1>
 
-        <h4>
-            fd
-        </h4>
+        <p>Зис ис э вандерфул дескрипшн оф сёрд блок</p>
+    </div>
 
-        <h4>
-            fd
-        </h4>
+    <div class="block_last">
+        <h1>Зе ласт блок</h1>
 
-        <h4>
-            fd
-        </h4>
-
-        <h4>
-            fd
-        </h4>
-
-        <h4>
-            fd
-        </h4>
-
-        <h4>
-            fd
-        </h4>
-
-        <h4>
-            fd
-        </h4>
-
-        <h4>
-            fd
-        </h4>
-
-        <h4>
-            fd
-        </h4>
-
-        <h4>
-            fd
-        </h4>
-
-        <h4>
-            fd
-        </h4>
-
-        <p>
-            pfioerofkerojkrgf
-            doiwjdiuqwhdiwueudf
-            fvfejvnfekjvjnkjwiufwd
-            qweqiuhwe8fu
-        </p>
-
-        
+        <p>Зис ис э греат дескрипшн оф ласт блок</p>
     </div>
 </body>
 </html>
